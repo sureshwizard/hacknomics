@@ -1,0 +1,11 @@
+{
+  "user": "ravi_foodcart",
+  "sector": "Street Food",
+  "location": "Madurai",
+  "loan_readiness_score": 62,
+  "cashflow_expected": 4100,
+  "recommended_actions": [
+    "Shift daily purchases to weekly bulk buys.",
+    "Offer a ₹10 combo discount to boost lunchtime traffic."
+  ]
+}

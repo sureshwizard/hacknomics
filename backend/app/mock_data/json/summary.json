@@ -1,0 +1,17 @@
+{
+  "month": "October 2025",
+  "total_expense": 5115,
+  "avg_daily_spend": 341,
+  "highest_category": "Gas Cylinder",
+  "category_breakdown": {
+    "Tea Leaves": 900,
+    "Milk": 240,
+    "Gas Cylinder": 1900,
+    "Snacks": 310,
+    "Electricity": 700,
+    "Travel": 180,
+    "Repair": 400,
+    "Marketing": 250
+  },
+  "trend": "Slightly rising expenses due to fuel and utility costs."
+}

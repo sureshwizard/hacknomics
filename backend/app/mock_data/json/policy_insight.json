@@ -1,0 +1,80 @@
+{
+  "country": "United States",
+  "context": "Small Business Financial Resilience and Sustainability Policies (2025)",
+  "summary": "In 2025, the U.S. government has introduced multiple programs aimed at helping small and mid-sized businesses improve financial sustainability, optimize energy costs, and access affordable financing. These policies directly impact expense-heavy areas like utilities, logistics, and workforce operations.",
+  "key_policies": [
+    {
+      "policy_id": "SB-ENERGY-2025",
+      "title": "Small Business Energy Efficiency Rebate Program",
+      "issued_by": "U.S. Department of Energy (DOE)",
+      "effective_from": "2025-04-01",
+      "description": "Provides up to 30% tax credit for businesses investing in energy-efficient equipment, renewable energy integration, or smart IoT-based energy monitoring systems. Applicable to cafes, retail stores, and service SMEs.",
+      "eligibility": "SMBs with annual revenue under $5 million and verified energy cost reduction plan.",
+      "benefits": [
+        "Up to $25,000 federal tax credit for energy upgrades",
+        "Reduction in monthly utility costs by 10–20%",
+        "Priority access to low-interest DOE green loans"
+      ],
+      "impact_area": "Electricity and Energy Expenses",
+      "reference": "https://www.energy.gov/savings"
+    },
+    {
+      "policy_id": "FUND-SMB-LOAN-2025",
+      "title": "Community Advantage Small Business Loan Expansion",
+      "issued_by": "U.S. Small Business Administration (SBA)",
+      "effective_from": "2025-06-15",
+      "description": "Enhances SBA-backed loans for small business owners, simplifying application processes and reducing collateral requirements for short-term capital needs.",
+      "eligibility": "Registered SMBs operating for at least 1 year with annual revenue below $10 million.",
+      "benefits": [
+        "Loans up to $350,000 with flexible repayment terms",
+        "Reduced documentation and fast-track approval in under 10 days",
+        "Special interest reduction for businesses using verified AI-based bookkeeping tools"
+      ],
+      "impact_area": "Finance and Capital Access",
+      "reference": "https://www.sba.gov/funding-programs/loans"
+    },
+    {
+      "policy_id": "TRANSPORT-ECO-INCENTIVE",
+      "title": "Green Logistics & Transport Subsidy Initiative",
+      "issued_by": "U.S. Department of Transportation (DOT)",
+      "effective_from": "2025-03-01",
+      "description": "Encourages businesses to switch to low-emission or electric transport for delivery and supplier logistics by offering partial subsidies and carbon credits.",
+      "eligibility": "Businesses engaged in delivery, supply, or logistics operations using company-owned or leased vehicles.",
+      "benefits": [
+        "Up to $5,000 rebate per electric commercial vehicle",
+        "Carbon credits redeemable via the U.S. Clean Energy Exchange",
+        "50% off toll fees for certified electric delivery vehicles"
+      ],
+      "impact_area": "Travel and Transportation",
+      "reference": "https://www.transportation.gov/greenbiz"
+    },
+    {
+      "policy_id": "CLEAN-2025",
+      "title": "Clean Supply and Waste Reduction Act",
+      "issued_by": "U.S. Environmental Protection Agency (EPA)",
+      "effective_from": "2025-01-10",
+      "description": "Mandates sustainable packaging and waste management practices for food & beverage businesses, with grants available for transitioning to recyclable materials.",
+      "eligibility": "SMBs in retail, food services, or manufacturing with less than 50 employees.",
+      "benefits": [
+        "One-time $10,000 grant for waste management upgrades",
+        "Recognition under the Green Business Certification Program",
+        "10% procurement bonus on federal supplier listings"
+      ],
+      "impact_area": "Sustainability and Inventory Management",
+      "reference": "https://www.epa.gov/smm"
+    }
+  ],
+  "economic_impact_summary": {
+    "overall_benefit_index": 8.7,
+    "expected_savings_range": "10–25% operational cost reduction",
+    "primary_beneficiaries": [
+      "Small retail shops",
+      "Tea/coffee outlets",
+      "Local grocery and supply businesses",
+      "Food manufacturing SMEs"
+    ],
+    "trend": "High policy alignment for AI-driven and energy-conscious SMBs in 2025."
+  },
+  "recommendation": "Your recent expense data shows high spending in 'Electricity Bill' and 'Gas Cylinder'. You may qualify for the DOE rebate program to offset costs by upgrading to energy-efficient appliances. Also consider SBA’s Community Advantage loans for short-term capital improvement funding.",
+  "generated_at": "2025-10-30T22:40:00Z"
+}

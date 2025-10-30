@@ -1,0 +1,96 @@
+{
+  "report_date": "2025-11-01",
+  "month": "October 2025",
+  "overview": {
+    "total_income": 8200,
+    "total_expense": 7450,
+    "net_balance": 750,
+    "saving_rate": "9.1%",
+    "trend": "Slightly positive cashflow compared to September 2025."
+  },
+  "categories": [
+    {
+      "name": "Tea Leaves",
+      "total": 1800,
+      "percentage": 24.1,
+      "change_vs_last_month": 5.0
+    },
+    {
+      "name": "Milk",
+      "total": 480,
+      "percentage": 6.4,
+      "change_vs_last_month": 0.5
+    },
+    {
+      "name": "Gas Cylinder",
+      "total": 1900,
+      "percentage": 25.5,
+      "change_vs_last_month": -2.0
+    },
+    {
+      "name": "Snacks",
+      "total": 620,
+      "percentage": 8.3,
+      "change_vs_last_month": 4.1
+    },
+    {
+      "name": "Electricity Bill",
+      "total": 1450,
+      "percentage": 19.5,
+      "change_vs_last_month": 0.0
+    },
+    {
+      "name": "Travel",
+      "total": 370,
+      "percentage": 5.0,
+      "change_vs_last_month": 3.3
+    },
+    {
+      "name": "Repair",
+      "total": 700,
+      "percentage": 9.4,
+      "change_vs_last_month": 1.8
+    },
+    {
+      "name": "Water Can",
+      "total": 160,
+      "percentage": 2.1,
+      "change_vs_last_month": 0.0
+    }
+  ],
+  "cashflow_summary": {
+    "starting_balance": 1200,
+    "total_inflows": 8200,
+    "total_outflows": 7450,
+    "ending_balance": 1950,
+    "projected_next_month_balance": 2300,
+    "note": "Healthy inflows from sales and service income offset expenses."
+  },
+  "alerts": [
+    {
+      "type": "info",
+      "message": "Fuel and energy prices increased by 2% compared to last month."
+    },
+    {
+      "type": "warning",
+      "message": "Travel expenses rising slightly — consider route optimization."
+    },
+    {
+      "type": "success",
+      "message": "Cash reserves above threshold — good financial stability."
+    }
+  ],
+  "us_policy_context": {
+    "title": "Small Business Energy Efficiency Rebate (USA)",
+    "description": "Eligible SMBs can claim up to 30% tax credits on energy-efficient appliance upgrades under the 2025 Federal Energy Efficiency Act.",
+    "source": "https://www.energy.gov/policy",
+    "impact": "Potential savings on utility-related expenses for small retailers and cafes."
+  },
+  "insights": {
+    "1": "Gas Cylinder and Tea Leaves together make up nearly half of total expenses — potential bulk purchase discount opportunity.",
+    "2": "Electricity usage consistent month-over-month; explore energy rebate eligibility under U.S. policy for efficiency incentives.",
+    "3": "Travel costs are trending upward — indicates either supply expansion or inefficiencies in routing.",
+    "4": "Overall expense control improving despite fuel cost inflation."
+  },
+  "generated_at": "2025-10-30T22:15:00Z"
+}

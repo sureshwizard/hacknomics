@@ -1,0 +1,10 @@
+{
+  "schemes": [
+    {
+      "name": "PM Mudra Yojana",
+      "eligibility": "Micro-enterprises with turnover < ₹10L",
+      "loan_limit": "₹50,000 - ₹10,00,000",
+      "benefit": "Low-interest micro-loans with no collateral"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+pyttsx3    # optional; used if you run TTS locally

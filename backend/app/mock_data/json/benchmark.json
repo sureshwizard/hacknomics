@@ -1,0 +1,13 @@
+{
+  "user": "radha_tea_stall",
+  "sector": "Tea & Snacks",
+  "location": "Chennai",
+  "metrics": {
+    "avg_peer_monthly_expense": 5300,
+    "user_expense": 5115,
+    "expense_percentile": 42,
+    "profit_margin_peer_avg": 22,
+    "user_profit_margin": 18
+  },
+  "insight": "Your overall spending is 4% lower than local peers, but your profit margin trails by 4 points — likely due to rising utilities."
+}

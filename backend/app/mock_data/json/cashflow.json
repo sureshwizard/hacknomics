@@ -1,0 +1,10 @@
+{
+  "period_days": 14,
+  "forecast": {
+    "best_case": 3500,
+    "expected": 2700,
+    "worst_case": 1800
+  },
+  "trend": "Expenses are expected to stabilize mid-month, but liquidity remains tight until refill purchase on Day 12.",
+  "recommendation": "Reduce supplier trips (Travel) to once every 3 days to save ₹240 this fortnight."
+}

@@ -1,0 +1,13 @@
+{
+  "chart_type": "bar",
+  "data": [
+    {"category": "Tea Leaves", "amount": 900},
+    {"category": "Milk", "amount": 240},
+    {"category": "Gas Cylinder", "amount": 1900},
+    {"category": "Snacks", "amount": 310},
+    {"category": "Electricity", "amount": 700},
+    {"category": "Travel", "amount": 180},
+    {"category": "Repair", "amount": 400},
+    {"category": "Marketing", "amount": 250}
+  ]
+}

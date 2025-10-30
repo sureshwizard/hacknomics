@@ -1,0 +1,80 @@
+/* Base reset and fonts */
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Inter','Roboto',sans-serif}
+body{background:#f4f6f9;color:#1f2937}
+.app-root{display:flex;min-height:100vh}
+
+
+/* Sidebar (adapted from your styles.css) */
+.sidebar{width:240px;background:#1f3659;color:#fff;display:flex;flex-direction:column;transition:width .3s}
+.sidebar.collapsed{width:60px}
+.sidebar .toggle{background:#0a1d3a;padding:1rem;text-align:center;cursor:pointer}
+.sidebar ul{list-style:none;padding:1rem}
+.sidebar ul li{display:flex;align-items:center;padding:12px;margin:8px 0;background:rgba(255,255,255,.06);border-radius:6px;cursor:pointer;transition:background .15s}
+.sidebar ul li:hover{background:#0e5fb8}
+.sidebar .icon{width:28px;text-align:center;margin-right:10px}
+.sidebar .text{flex:1}
+.sidebar.collapsed ul li .text{display:none}
+
+
+/* Content area */
+.content-area{flex:1;padding:24px}
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.card{background:#fff;padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(16,24,40,0.06);margin-bottom:16px}
+.kpis{display:flex;gap:12px}
+.kpi{flex:1;padding:12px}
+
+
+/* Responsive */
+@media(max-width:768px){.app-root{flex-direction:column}.sidebar{width:100%;flex-direction:row}.sidebar ul{display:flex;flex-direction:row;padding:.5rem;overflow-x:auto}.sidebar .toggle{display:none}.content-area{padding:12px}}
+
+
+/* Small helpers */
+.btn{display:inline-block;padding:8px 12px;background:#0e5fb8;color:#fff;border-radius:8px;border:none;cursor:pointer}
+.input{padding:8px 10px;border:1px solid #e6edf3;border-radius:8px;width:100%}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:8px;border-bottom:1px solid #eef2f7;text-align:left}
+
+
+.dashboard-container h2 {
+  margin-bottom: 1rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 1rem;
+}
+.ask-ai-container {
+  padding: 2rem;
+}
+
+.ask-ai-container textarea {
+  width: 100%;
+  height: 100px;
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+}
+
+.ask-ai-container button {
+  background: #1f3659;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.ai-result {
+  margin-top: 1rem;
+  background: #f5f7fa;
+  padding: 1rem;
+  border-radius: 8px;
+}

@@ -1,0 +1,17 @@
+{
+  "user": "radha_tea_stall",
+  "loan_readiness_score": 45,
+  "status": "Needs Improvement",
+  "analysis": {
+    "avg_monthly_profit": 1200,
+    "expense_volatility": "Medium",
+    "payment_history": "Consistent",
+    "risk_factor": "High cash expenses, low reserves"
+  },
+  "suggested_actions": [
+    "Delay non-essential bulk purchases until week 3.",
+    "Start a ₹500/month reserve fund to improve credit readiness.",
+    "Digitize daily sales to track cash inflow more accurately."
+  ],
+  "estimated_cashflow_improvement": "+₹2,200 if actions applied."
+}

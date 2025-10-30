@@ -1,0 +1,83 @@
+{
+  "country": "USA",
+  "category": "Small Business & Fintech Support",
+  "programs": [
+    {
+      "id": "sba_microloan",
+      "program_name": "SBA Microloan Program",
+      "agency": "U.S. Small Business Administration (SBA)",
+      "eligibility": "U.S.-based small businesses with fewer than 500 employees and annual revenue under $1M.",
+      "benefit": "Low-interest microloans up to $50,000 to help with working capital, inventory, or equipment.",
+      "impact_focus": "Financial inclusion and small business liquidity.",
+      "apply_link": "https://www.sba.gov/funding-programs/loans/microloans",
+      "suggested_score_threshold": 50,
+      "monexa_message": "Your current loan-readiness score of 55 makes you eligible for SBA’s Microloan program."
+    },
+    {
+      "id": "sbir_phase1",
+      "program_name": "Small Business Innovation Research (SBIR) Program – Phase I",
+      "agency": "U.S. Small Business Administration (SBA)",
+      "eligibility": "U.S.-based small businesses engaged in innovative R&D or technology solutions.",
+      "benefit": "Federal grant funding ($50K–$250K) to develop and test innovative products or AI-driven tools.",
+      "impact_focus": "Encourages AI and technology-led small business innovation.",
+      "apply_link": "https://www.sbir.gov/",
+      "suggested_score_threshold": 60,
+      "monexa_message": "You can apply for the SBIR Innovation Grant to scale your AI-based solution."
+    },
+    {
+      "id": "community_advantage",
+      "program_name": "SBA Community Advantage Loan Program",
+      "agency": "U.S. Small Business Administration (SBA)",
+      "eligibility": "Businesses in underserved or low-income communities seeking loans up to $350,000.",
+      "benefit": "Supports minority, women-owned, and rural entrepreneurs with flexible terms and mentoring.",
+      "impact_focus": "Equitable access to capital for small and minority businesses.",
+      "apply_link": "https://www.sba.gov/partners/lenders/7a-loan-program/types-7a-loans",
+      "suggested_score_threshold": 45,
+      "monexa_message": "Your community business qualifies for the SBA Community Advantage loan."
+    },
+    {
+      "id": "state_trade_expansion",
+      "program_name": "State Trade Expansion Program (STEP)",
+      "agency": "U.S. Small Business Administration (SBA)",
+      "eligibility": "U.S.-based SMEs interested in exporting or expanding into new markets.",
+      "benefit": "Funding assistance for international marketing, trade missions, and compliance.",
+      "impact_focus": "Helps small businesses expand globally and build market resilience.",
+      "apply_link": "https://www.sba.gov/funding-programs/grants/state-trade-expansion-program-step",
+      "suggested_score_threshold": 65,
+      "monexa_message": "With your steady cashflow, you qualify for SBA’s STEP program to expand abroad."
+    },
+    {
+      "id": "women_business_center",
+      "program_name": "Women’s Business Center (WBC) Initiative",
+      "agency": "U.S. Small Business Administration (SBA)",
+      "eligibility": "Women entrepreneurs or small business owners across the U.S.",
+      "benefit": "Free mentorship, funding access, and entrepreneurial training.",
+      "impact_focus": "Gender equity in entrepreneurship and financial literacy.",
+      "apply_link": "https://www.sba.gov/local-assistance/resource-partners/womens-business-centers",
+      "suggested_score_threshold": 30,
+      "monexa_message": "As a woman entrepreneur, you can join the SBA Women’s Business Center for free mentorship."
+    },
+    {
+      "id": "green_fintech_innovation",
+      "program_name": "DOE Clean Energy & Green Innovation Funding",
+      "agency": "U.S. Department of Energy (DOE)",
+      "eligibility": "Startups or small businesses developing clean energy, sustainable finance, or eco-innovation products.",
+      "benefit": "R&D funding ($100K–$500K) for sustainable innovation and renewable energy initiatives.",
+      "impact_focus": "Supports green economy and sustainable market innovation.",
+      "apply_link": "https://www.energy.gov/funding-financing",
+      "suggested_score_threshold": 70,
+      "monexa_message": "Your sustainability metrics suggest eligibility for DOE Clean Energy Grants."
+    },
+    {
+      "id": "minority_business_development",
+      "program_name": "Minority Business Development Agency (MBDA) Grants",
+      "agency": "U.S. Department of Commerce",
+      "eligibility": "Minority-owned U.S. small businesses seeking growth or export opportunities.",
+      "benefit": "Business development grants, capital access, and market expansion support.",
+      "impact_focus": "Diversity and inclusion in entrepreneurship.",
+      "apply_link": "https://www.mbda.gov/",
+      "suggested_score_threshold": 40,
+      "monexa_message": "Based on your profile, MBDA grants may be suitable for your minority-owned enterprise."
+    }
+  ]
+}

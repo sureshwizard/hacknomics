@@ -1,0 +1,398 @@
+[
+  {
+    "date": "2025-10-01",
+    "category": "Tea Leaves",
+    "amount": 450.0,
+    "note": "Monthly bulk purchase"
+  },
+  {
+    "date": "2025-10-02",
+    "category": "Milk",
+    "amount": 120.0,
+    "note": "Daily supplier"
+  },
+  {
+    "date": "2025-10-03",
+    "category": "Sugar",
+    "amount": 85.0,
+    "note": "Local grocery"
+  },
+  {
+    "date": "2025-10-04",
+    "category": "Gas Cylinder",
+    "amount": 950.0,
+    "note": "Refill"
+  },
+  {
+    "date": "2025-10-05",
+    "category": "Snacks",
+    "amount": 150.0,
+    "note": "Side items"
+  },
+  {
+    "date": "2025-10-06",
+    "category": "Travel",
+    "amount": 80.0,
+    "note": "Market visit"
+  },
+  {
+    "date": "2025-10-07",
+    "category": "Plastic Cups",
+    "amount": 60.0,
+    "note": "Inventory"
+  },
+  {
+    "date": "2025-10-08",
+    "category": "Electricity Bill",
+    "amount": 700.0,
+    "note": "Shop bill"
+  },
+  {
+    "date": "2025-10-09",
+    "category": "Water Can",
+    "amount": 40.0,
+    "note": "Utility"
+  },
+  {
+    "date": "2025-10-10",
+    "category": "Repair",
+    "amount": 400.0,
+    "note": "Stove repair"
+  },
+  {
+    "date": "2025-10-11",
+    "category": "Tea Leaves",
+    "amount": 450.0,
+    "note": "Weekly top-up"
+  },
+  {
+    "date": "2025-10-12",
+    "category": "Milk",
+    "amount": 120.0,
+    "note": "Daily supplier"
+  },
+  {
+    "date": "2025-10-13",
+    "category": "Snacks",
+    "amount": 160.0,
+    "note": "Side items"
+  },
+  {
+    "date": "2025-10-14",
+    "category": "Gas Cylinder",
+    "amount": 950.0,
+    "note": "Refill"
+  },
+  {
+    "date": "2025-10-15",
+    "category": "Travel",
+    "amount": 100.0,
+    "note": "Supply pickup"
+  },
+  {
+    "date": "2025-10-02",
+    "category": "Milk",
+    "amount": 120.0,
+    "note": "Daily supplier"
+  },
+  {
+    "date": "2025-10-03",
+    "category": "Sugar",
+    "amount": 85.0,
+    "note": "Local grocery"
+  },
+  {
+    "date": "2025-10-04",
+    "category": "Gas Cylinder",
+    "amount": 950.0,
+    "note": "Refill"
+  },
+  {
+    "date": "2025-10-05",
+    "category": "Snacks",
+    "amount": 150.0,
+    "note": "Side items"
+  },
+  {
+    "date": "2025-10-06",
+    "category": "Travel",
+    "amount": 80.0,
+    "note": "Market visit"
+  },
+  {
+    "date": "2025-10-07",
+    "category": "Plastic Cups",
+    "amount": 60.0,
+    "note": "Inventory"
+  },
+  {
+    "date": "2025-10-08",
+    "category": "Electricity Bill",
+    "amount": 700.0,
+    "note": "Shop bill"
+  },
+  {
+    "date": "2025-10-09",
+    "category": "Water Can",
+    "amount": 40.0,
+    "note": "Utility"
+  },
+  {
+    "date": "2025-10-10",
+    "category": "Repair",
+    "amount": 400.0,
+    "note": "Stove repair"
+  },
+  {
+    "date": "2025-10-11",
+    "category": "Tea Leaves",
+    "amount": 450.0,
+    "note": "Weekly top-up"
+  },
+  {
+    "date": "2025-10-12",
+    "category": "Milk",
+    "amount": 120.0,
+    "note": "Daily supplier"
+  },
+  {
+    "date": "2025-10-13",
+    "category": "Snacks",
+    "amount": 160.0,
+    "note": "Side items"
+  },
+  {
+    "date": "2025-10-14",
+    "category": "Gas Cylinder",
+    "amount": 950.0,
+    "note": "Refill"
+  },
+  {
+    "date": "2025-10-15",
+    "category": "Travel",
+    "amount": 100.0,
+    "note": "Supply pickup"
+  },
+  {
+    "date": "2025-10-16",
+    "category": "Vegetables",
+    "amount": 250.0,
+    "note": "Daily market"
+  },
+  {
+    "date": "2025-10-17",
+    "category": "Coffee Powder",
+    "amount": 320.0,
+    "note": "Local grocery"
+  },
+  {
+    "date": "2025-10-18",
+    "category": "Internet Bill",
+    "amount": 499.0,
+    "note": "Monthly utility"
+  },
+  {
+    "date": "2025-10-19",
+    "category": "Milk",
+    "amount": 120.0,
+    "note": "Daily supplier"
+  },
+  {
+    "date": "2025-10-20",
+    "category": "Snacks",
+    "amount": 145.0,
+    "note": "Side items"
+  },
+  {
+    "date": "2025-10-21",
+    "category": "Water Can",
+    "amount": 40.0,
+    "note": "Utility"
+  },
+  {
+    "date": "2025-10-22",
+    "category": "Cleaning Supplies",
+    "amount": 180.0,
+    "note": "Inventory"
+  },
+  {
+    "date": "2025-10-23",
+    "category": "Rent",
+    "amount": 8000.0,
+    "note": "Monthly payment"
+  },
+  {
+    "date": "2025-10-24",
+    "category": "Sugar",
+    "amount": 85.0,
+    "note": "Local grocery"
+  },
+  {
+    "date": "2025-10-25",
+    "category": "Travel",
+    "amount": 90.0,
+    "note": "Supplier visit"
+  },
+  {
+    "date": "2025-10-26",
+    "category": "Milk",
+    "amount": 120.0,
+    "note": "Daily supplier"
+  },
+  {
+    "date": "2025-10-27",
+    "category": "Tea Leaves",
+    "amount": 450.0,
+    "note": "Weekly top-up"
+  },
+  {
+    "date": "2025-10-28",
+    "category": "Gas Cylinder",
+    "amount": 950.0,
+    "note": "Refill"
+  },
+  {
+    "date": "2025-10-29",
+    "category": "Stationery",
+    "amount": 110.0,
+    "note": "Office supplies"
+  },
+  {
+    "date": "2025-10-30",
+    "category": "Snacks",
+    "amount": 150.0,
+    "note": "Side items"
+  },
+  {
+    "date": "2025-10-31",
+    "category": "Water Can",
+    "amount": 40.0,
+    "note": "Utility"
+  },
+  {
+    "date": "2025-11-01",
+    "category": "Travel",
+    "amount": 120.0,
+    "note": "Emergency trip"
+  },
+  {
+    "date": "2025-11-02",
+    "category": "Milk",
+    "amount": 120.0,
+    "note": "Daily supplier"
+  },
+  {
+    "date": "2025-11-03",
+    "category": "Vegetables",
+    "amount": 280.0,
+    "note": "Daily market"
+  },
+  {
+    "date": "2025-11-04",
+    "category": "Maintenance",
+    "amount": 600.0,
+    "note": "Electrical fix"
+  },
+  {
+    "date": "2025-11-05",
+    "category": "Sugar",
+    "amount": 85.0,
+    "note": "Local grocery"
+  },
+  {
+    "date": "2025-11-06",
+    "category": "Gas Cylinder",
+    "amount": 950.0,
+    "note": "Refill"
+  },
+  {
+    "date": "2025-11-07",
+    "category": "Snacks",
+    "amount": 135.0,
+    "note": "Side items"
+  },
+  {
+    "date": "2025-11-08",
+    "category": "Tea Leaves",
+    "amount": 450.0,
+    "note": "Weekly top-up"
+  },
+  {
+    "date": "2025-11-09",
+    "category": "Water Can",
+    "amount": 40.0,
+    "note": "Utility"
+  },
+  {
+    "date": "2025-11-10",
+    "category": "Electricity Bill",
+    "amount": 750.0,
+    "note": "Shop bill"
+  },
+  {
+    "date": "2025-11-11",
+    "category": "Travel",
+    "amount": 80.0,
+    "note": "Market visit"
+  },
+  {
+    "date": "2025-11-12",
+    "category": "Plastic Cups",
+    "amount": 60.0,
+    "note": "Inventory"
+  },
+  {
+    "date": "2025-11-13",
+    "category": "Milk",
+    "amount": 120.0,
+    "note": "Daily supplier"
+  },
+  {
+    "date": "2025-11-14",
+    "category": "Snacks",
+    "amount": 165.0,
+    "note": "Side items"
+  },
+  {
+    "date": "2025-11-15",
+    "category": "Coffee Powder",
+    "amount": 320.0,
+    "note": "Local grocery"
+  },
+  {
+    "date": "2025-11-16",
+    "category": "Water Can",
+    "amount": 40.0,
+    "note": "Utility"
+  },
+  {
+    "date": "2025-11-17",
+    "category": "Gas Cylinder",
+    "amount": 950.0,
+    "note": "Refill"
+  },
+  {
+    "date": "2025-11-18",
+    "category": "Repair",
+    "amount": 300.0,
+    "note": "Plumbing"
+  },
+  {
+    "date": "2025-11-19",
+    "category": "Travel",
+    "amount": 100.0,
+    "note": "Supply pickup"
+  },
+  {
+    "date": "2025-11-20",
+    "category": "Milk",
+    "amount": 120.0,
+    "note": "Daily supplier"
+  },
+  {
+    "date": "2025-11-21",
+    "category": "Vegetables",
+    "amount": 240.0,
+    "note": "Daily market"
+  }
+]
